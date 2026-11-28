@@ -1,0 +1,8 @@
+MERCY 1.3 Mobile Edition
+1. Rozpakuj ZIP.
+2. Na github.com utwórz publiczne repozytorium mercy-mobile.
+3. Add file > Upload files: wgraj index.html, manifest.webmanifest, sw.js i obie ikony bez folderu nadrzędnego. Commit changes.
+4. Settings > Pages > Deploy from a branch > main > /(root) > Save.
+5. Otwórz adres opublikowanej strony w Safari na iPhonie. Udostępnij > Dodaj do ekranu początkowego > Otwórz jako aplikację internetową (jeśli widoczne) > Dodaj.
+6. Uruchom online raz, potem sprawdź działanie offline.
+Dźwięk wymaga interakcji. Alarm w tle lub po blokadzie nie jest gwarantowany. Frosted Glass jest symulacją, nie pokazuje prawdziwej tapety. Focus Mode systemowy nie jest dostępny. Domyślny profil automatyczny wybiera 2,3% rezonansu na iPhonie.
